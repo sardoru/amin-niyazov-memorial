@@ -14,7 +14,7 @@ He was dismissed in 1955 by his former classmate Nikita Khrushchev, bore it with
 
 ## Features
 
-- 🎬 **Documentary film**: *The First Secretary* in English, Russian and Uzbek (*Birinchi kotib*). The Russian and Uzbek sites play their own cuts; subtitles are available in all three.
+- 🎬 **Documentary film**: *The First Secretary* in English, Russian and Uzbek (*Birinchi kotib*). The Russian and Uzbek sites play their own cuts; subtitles are available in all three. Dedicated shareable screening pages at `/film/en/`, `/film/ru/`, and `/film/uz/` add clickable timestamp chapters, copyable links (including `?t=` timestamps), and a word-by-word synchronized transcript.
 - 📖 **Biography in chapters**: a sticky chapter thread on desktop, a chapter sheet on phones, a reading-progress line, and current-chapter context in the top bar.
 - 🧭 **At a glance**: a fact file plus a "career ladder" chart of every office he held on a 1925–1960 axis.
 - 🏗️ **What He Built**: six domains with custom icons.
@@ -51,7 +51,7 @@ index.html            the whole site: markup, CSS and JS; translations live in c
 assets/               ikat silk, paper texture, icons.svg sprite, seal ring and divider (SVG masks)
 photos/               original archival photographs (unchanged)
 photos/web/           trimmed, resized WebP copies used by the page
-film/                 posters and subtitle tracks (films live in Vercel Blob)
+film/                 dedicated film pages (/film/{en,ru,uz}/), player.css/js, word-timed transcript JSONs, posters and VTT subtitles (films live in Vercel Blob)
 favicon.svg, *.png, site.webmanifest, og-image.jpg
 design/               brief and Higgsfield boards (not deployed; see .vercelignore)
 ```
